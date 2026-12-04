@@ -1,4 +1,4 @@
-[User guide](Home) · [Custom CSS](custom-css.md)
+[User guide](Home) · [Custom CSS](Customize-book-pages-with-CSS)
 
 Connect Perigee to a [bookOrbit](https://github.com/bookorbit/bookorbit) server you or someone you trust runs. Perigee does not provide a hosted account. You can skip setup and keep reading local books, taking notes and using bookmarks normally. OPDS catalogues can be used independently.
 
@@ -19,7 +19,7 @@ Connect Perigee to a [bookOrbit](https://github.com/bookorbit/bookorbit) server 
 | Status, rating and review | Synced for matched books. Perigee's local shelves have fewer statuses than bookOrbit; the server view can show statuses that have no local shelf. |
 | Reading activity | Timed page reads go to bookOrbit's reading statistics when confirmed; they are also kept on the device. |
 | Book files | Browse **Home**, **Catalogue** and **Collections** on the server and download titles you want offline. Local book files are not uploaded automatically. Use **Send to the server** from a book's menu (or select multiple books to send them together) if desired and permitted. |
-| Appearance and local library organization | Not synced. Use the [local library backup](README.md#back-up-or-move-your-library) to move CSS and other supported reading settings. |
+| Appearance and local library organization | Not synced. Use the [local library backup](Home#back-up-or-move-your-library) to move CSS and other supported reading settings. |
 
 ## If syncing does not work
 
@@ -29,4 +29,4 @@ Connect Perigee to a [bookOrbit](https://github.com/bookorbit/bookorbit) server 
 - **No position offer:** make a real page turn on the other device, let it sync and reopen the matched book. The same position is not offered twice just because its page number changed under a different font or layout. If you have a pending offer, choose what to do with it. Check both devices' clocks if ordering seems wrong.
 - **Going offline or signing out:** downloaded books stay on the device and remain readable. Signing out removes the connection, not the books. Sync is not a substitute for a backup; before clearing storage, uninstalling or deleting a book, check that unsent local changes and the actual files are safe.
 
-See the [bookOrbit specification](../specs/sync-bookorbit.md) for the implementation details and [Privacy](../privacy.md) for what Perigee sends to a connected server.
+See the [bookOrbit specification](https://github.com/juev/perigee/blob/main/docs/specs/sync-bookorbit.md) for the implementation details and [Privacy](https://github.com/juev/perigee/blob/main/docs/privacy.md) for what Perigee sends to a connected server.

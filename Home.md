@@ -1,4 +1,4 @@
-Perigee is a paginated e-book reader for Android 11 and later. It uses crengine, the layout engine used by KOReader, for features such as book-language hyphenation, justified text and footnotes at the bottom of the page. It opens local books without a network connection or sign-in. [bookOrbit sync](bookorbit.md) is optional.
+Perigee is a paginated e-book reader for Android 11 and later. It uses crengine, the layout engine used by KOReader, for features such as book-language hyphenation, justified text and footnotes at the bottom of the page. It opens local books without a network connection or sign-in. [bookOrbit sync](Optional-bookOrbit-sync) is optional.
 
 - [Getting started](#getting-started)
 - [Library and OPDS](#library-and-opds)
@@ -12,7 +12,7 @@ This guide uses the newer menu layout. If you don't see a command, check for an 
 
 ## Getting started
 
-1. Install from [Google Play](https://play.google.com/store/apps/details?id=org.evsyukov.perigee) or use the signed APK from [GitHub Releases](https://github.com/juev/perigee/releases). See [installation options](../../README.md#installing) for Obtainium and manual installation.
+1. Install from [Google Play](https://play.google.com/store/apps/details?id=org.evsyukov.perigee) or use the signed APK from [GitHub Releases](https://github.com/juev/perigee/releases). See [installation options](https://github.com/juev/perigee/blob/main/README.md#installing) for Obtainium and manual installation.
 2. In the library, tap **Open a book** and select a file in Android's file picker. To add a folder instead, use the library menu **⋮ → Folders with books → Add a folder** and grant access to that folder. Perigee scans its subfolders too.
 3. Tap a book to read it. Swipe to turn the page, or tap the centre to show the reading controls. Your place is saved locally when you leave.
 
@@ -47,7 +47,7 @@ Tap the centre, then the gear (**Settings**). Start with the built-in controls b
 - **Reading setup** previews page size, spacing and appearance on the actual book; **Appearance profiles** lets you save and switch between named combinations. Profiles do not include custom CSS. Use **Book formatting** to override only the book properties you want to ignore, rather than disabling all its formatting.
 - **Screen and controls** gathers tap zones, landscape page count, progress line and day/night options. Turn **Two pages in landscape** off for one full-width page. Try the optional reading ruler if it helps you keep your place on a line.
 - **Read aloud** uses your device's Android TTS by default. Choose an installed voice in the speech settings and use the playback controls. It can continue with the screen off and optionally highlight the spoken sentence. The optional **External TTS (OpenAI format)** sends text to the speech server you configure; use device TTS if you don't want text sent to that server.
-- Use [Custom CSS](custom-css.md) for a narrower change such as larger chapter titles, smaller code, centred verse, or different link formatting.
+- Use [Custom CSS](Customize-book-pages-with-CSS) for a narrower change such as larger chapter titles, smaller code, centred verse, or different link formatting.
 
 ## Back up or move your library
 
@@ -55,4 +55,4 @@ In versions with **Export library** and **Restore library**, use these commands 
 
 On the receiving device, export anything you need to keep first: **Restore library** replaces existing records, catalogues and reading settings and signs out of bookOrbit there. Add the same book files or folders again so Perigee can match them to the restored records. Re-enter any catalogue passwords and reconnect to bookOrbit or an external speech server only if you use them.
 
-For implementation details see the [reader](../specs/reader.md), [library](../specs/library.md) and [OPDS](../specs/opds.md) specifications. For network and data use, see [Privacy](../privacy.md).
+For implementation details see the [reader](https://github.com/juev/perigee/blob/main/docs/specs/reader.md), [library](https://github.com/juev/perigee/blob/main/docs/specs/library.md) and [OPDS](https://github.com/juev/perigee/blob/main/docs/specs/opds.md) specifications. For network and data use, see [Privacy](https://github.com/juev/perigee/blob/main/docs/privacy.md).
