@@ -6,7 +6,7 @@ Perigee is a paginated e-book reader for Android 11 and later. It uses crengine,
 - [Appearance and reading aloud](#appearance-and-reading-aloud)
 - [Back up or move your library](#back-up-or-move-your-library)
 - [Connect and sync with bookOrbit](Optional-bookOrbit-sync)
-- [Customize book pages with CSS](custom-css.md)
+- [Customize book pages with CSS](Customize-book-pages-with-CSS)
 
 This guide uses the newer menu layout. If you don't see a command, check for an update. Some features reach stable releases after they first appear in a release candidate. The CSS guide also gives the older path to the editor.
 
