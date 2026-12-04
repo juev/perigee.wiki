@@ -1,6 +1,6 @@
 # Customize book pages with CSS
 
-[User guide](README.md) · [Optional bookOrbit sync](bookorbit.md)
+[User guide](Home) · [Optional bookOrbit sync](Optional-bookOrbit-sync)
 
 - [Open the editor and try a rule](#open-the-editor-and-try-a-rule)
 - [How rules match and override](#how-rules-match-and-override)
